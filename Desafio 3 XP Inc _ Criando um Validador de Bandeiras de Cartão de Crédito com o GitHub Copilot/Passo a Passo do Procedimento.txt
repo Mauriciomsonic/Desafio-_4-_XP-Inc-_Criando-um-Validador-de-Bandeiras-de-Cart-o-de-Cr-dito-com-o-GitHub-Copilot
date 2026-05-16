@@ -1,0 +1,41 @@
+1. Preparar o ambiente
+Certifique-se de que o Python está instalado corretamente.
+
+Verifique a versão com:
+
+bash
+
+
+python --version
+ou, em alguns ambientes:
+
+bash
+
+
+python3 --version
+2. Criar o arquivo principal
+Crie o arquivo credit_card_validator.py e insira a implementação do validador.
+
+3. Executar a validação
+Execute o script informando um número de cartão de teste.
+
+Exemplo:
+
+bash
+
+
+python credit_card_validator.py
+4. Informar o número do cartão
+O sistema deve receber uma entrada como:
+
+text
+
+
+4111111111111111
+5. Processar a validação
+O sistema deve:
+
+remover espaços e caracteres não numéricos;
+identificar a bandeira;
+validar o número com Luhn;
+exibir o status final.

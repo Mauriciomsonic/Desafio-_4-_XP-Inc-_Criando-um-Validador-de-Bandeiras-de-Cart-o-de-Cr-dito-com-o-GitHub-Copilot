@@ -1,0 +1,51 @@
+1. Entrada de dados
+O sistema lê registros de solicitantes a partir de um arquivo CSV ou banco SQLite.
+
+2. Validação
+Antes da análise, cada registro passa por validações de consistência:
+
+faixa etária
+renda positiva
+score dentro do intervalo esperado
+proporção de dívida
+integridade dos campos obrigatórios
+3. Avaliação
+O mecanismo de scoring aplica regras objetivas para calcular o risco:
+
+score de crédito
+comprometimento da renda
+histórico de inadimplência
+estabilidade profissional
+relação entre valor solicitado e renda
+4. Decisão
+Com base no risco total e nos critérios mínimos, o sistema define:
+
+aprovado
+reprovado
+5. Relatório
+O resultado é consolidado em JSON, com:
+
+quantidade total analisada
+aprovados e reprovados
+justificativa principal por solicitante
+Confiabilidade e robustez
+Este modelo é confiável para uso como base porque inclui:
+
+tratamento de exceções
+validação de dados de entrada
+logs operacionais
+modularidade
+tipagem explícita
+regras de negócio fáceis de ajustar
+Possíveis usos
+protótipo de análise de crédito
+motor de decisão para fintechs
+backend para sistema de concessão de empréstimos
+base para evolução com machine learning
+integração com interface web ou API REST
+Se desejar, Mauricio, eu posso fazer a próxima versão em Flask ou FastAPI, com:
+
+endpoint de upload de CSV
+consulta via API
+persistência em banco
+retorno em JSON pronto para produção.

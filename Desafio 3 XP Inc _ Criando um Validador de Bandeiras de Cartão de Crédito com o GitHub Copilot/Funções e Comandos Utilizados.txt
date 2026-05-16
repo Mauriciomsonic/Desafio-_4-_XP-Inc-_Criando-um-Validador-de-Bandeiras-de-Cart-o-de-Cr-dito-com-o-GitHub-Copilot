@@ -1,0 +1,12 @@
+Funções principais
+normalize_card_number(card_number)
+Responsável por remover espaços e caracteres inválidos, mantendo apenas dígitos.
+
+identify_card_brand(card_number)
+Identifica a bandeira com base nos prefixos do número.
+
+luhn_check(card_number)
+Executa o algoritmo de Luhn para validar a integridade numérica do cartão.
+
+validate_credit_card(card_number)
+Coordena todas as etapas de validação e retorna o resultado consolidado.

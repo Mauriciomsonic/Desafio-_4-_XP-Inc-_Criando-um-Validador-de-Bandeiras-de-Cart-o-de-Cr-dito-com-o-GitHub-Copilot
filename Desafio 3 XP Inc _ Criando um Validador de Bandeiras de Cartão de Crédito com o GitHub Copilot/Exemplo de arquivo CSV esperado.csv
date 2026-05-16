@@ -1,0 +1,4 @@
+applicant_id,name,age,monthly_income,requested_amount,credit_score,employment_years,debt_to_income_ratio,past_default
+1,Mauricio Silva,35,12000,30000,780,8,0.22,false
+2,Ana Souza,28,4500,25000,610,3,0.48,false
+3,Carlos Lima,19,3000,15000,540,1,0.55,true
